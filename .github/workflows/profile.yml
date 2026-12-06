@@ -1,0 +1,59 @@
+name: Update profile visuals
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:         # lets you run it manually
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 🐍 Snake eating your contributions
+      - name: Generate snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            generated/github-snake.svg
+            generated/github-snake-dark.svg?palette=github-dark
+
+      # 🧊 3D contribution graph
+      - name: Generate 3D contributions
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # 📊 Profile summary cards
+      - name: Generate summary cards
+        continue-on-error: true
+        uses: vn7n24fzkq/github-profile-summary-cards@release/v4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect generated files
+        run: |
+          mkdir -p generated
+          [ -d profile-3d-contrib ] && cp -r profile-3d-contrib generated/ || true
+          [ -d profile-summary-card-output ] && cp -r profile-summary-card-output generated/ || true
+          rm -rf profile-3d-contrib profile-summary-card-output
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add generated
+          git diff --cached --quiet || (git commit -m "chore: update profile visuals" && git push)
