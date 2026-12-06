@@ -1,7 +1,7 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Damith%20Shanelka%20Gamlath&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20%26%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/header.svg" width="100%" alt="header"/>
 
 <a href="https://github.com/damithshanelkagamlath29">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+Python+%26+Algorithms;Building+real+projects%2C+step+by+step;Exploring+AWS+Cloud+%26+Advanced+Networks;Aspiring+AI+Engineer+%F0%9F%9A%80" alt="Typing SVG" />
@@ -60,16 +60,43 @@ I'm an aspiring **AI and software engineer** from **Sri Lanka**, learning Python
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Live GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=damithshanelkagamlath29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damithshanelkagamlath29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=damithshanelkagamlath29&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
+
+<br/><br/>
+
+![Followers](https://img.shields.io/github/followers/damithshanelkagamlath29?style=for-the-badge&logo=github&color=0e75b6)
+![Last Commit](https://img.shields.io/github/last-commit/damithshanelkagamlath29/aws-cloud-foundations-practical-resources?style=for-the-badge&color=0e75b6)
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="profile details"/>
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="stats"/>
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="most commit language"/>
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="productive time"/>
+
+</div>
+
+---
+
+## 🧊 Contribution City
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/generated/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contributions"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/damithshanelkagamlath29/damithshanelkagamlath29/main/generated/github-snake-dark.svg" width="100%" alt="snake"/>
 
 </div>
 
@@ -98,6 +125,6 @@ I'm an aspiring **AI and software engineer** from **Sri Lanka**, learning Python
 
 *"Every expert was once a beginner."* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+
 
 </div>
